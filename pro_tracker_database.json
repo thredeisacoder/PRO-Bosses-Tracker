@@ -1,0 +1,569 @@
+{
+    "bosses": [
+        {
+            "id": "hoenn_gingery_jones",
+            "name": "Gingery Jones",
+            "region": "Hoenn",
+            "location": "Feral Site (Fiery Path)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Hoenn League",
+                "2400 Excavation Points"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "hoenn_guardian_(raikou)",
+            "name": "Guardian (Raikou)",
+            "region": "Hoenn",
+            "location": "Route 110 (Secret Base Alpha)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Hoenn League",
+                "Have at least 200 hours of playing time"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "hoenn_lt._surge",
+            "name": "Lt. Surge",
+            "region": "Hoenn",
+            "location": "New Mauville",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Hoenn League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "hoenn_morty",
+            "name": "Morty",
+            "region": "Hoenn",
+            "location": "Mt. Pyre 4F",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Johto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "hoenn_naruto_fanboy",
+            "name": "Naruto Fanboy",
+            "region": "Hoenn",
+            "location": "Desert Ruins",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Be Hoenn champion"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "hoenn_professor_birch",
+            "name": "Professor Birch",
+            "region": "Hoenn",
+            "location": "Verdanturf Town (House 2)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having defeated the Hoenn League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "hoenn_steven",
+            "name": "Steven",
+            "region": "Hoenn",
+            "location": "Valley Of Steel (Underground)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Hoenn League",
+                "2 Steel type pokemon in team",
+                "1 Pokémon with the move Iron Defense",
+                "Must have completed Steven's Quest in Valley Of Steel Eastern Peak"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "hoenn_tigerous",
+            "name": "Tigerous",
+            "region": "Hoenn",
+            "location": "Eumi Island Theme Park 2",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Hoenn League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "hoenn_toothless",
+            "name": "Toothless",
+            "region": "Hoenn",
+            "location": "Abandoned Ship B1F Room 1 (Route 108)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Hoenn League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_battlebot",
+            "name": "BattleBot",
+            "region": "Johto",
+            "location": "Dock Island (House 2)",
+            "cooldown_hours": 336,
+            "requirements": [
+                "Having completed the Johto League",
+                "Active Membership",
+                "200 hours play time"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_bruno",
+            "name": "Bruno",
+            "region": "Johto",
+            "location": "Mt. Mortar Lower Cave",
+            "cooldown_hours": 288,
+            "requirements": [
+                "An on-hand lineup of invariably level-100 Pokémon"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_bugsy",
+            "name": "Bugsy",
+            "region": "Johto",
+            "location": "Amazon Forest",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Johto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_gamers_pewdie_and_diepy",
+            "name": "Gamers Pewdie and Diepy",
+            "region": "Johto",
+            "location": "Goldenrod Gaming Corner",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Johto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_guardian_(suicune)",
+            "name": "Guardian (Suicune)",
+            "region": "Johto",
+            "location": "Lake Of Rage (Secluded Lake)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Johto League",
+                "Have at least 200 hours of playing time"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_lance_(dragons_shrine)",
+            "name": "Lance (Dragons Shrine)",
+            "region": "Johto",
+            "location": "Dragons Shrine",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Johto League",
+                "150 Evolved Data in Pokédex"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_lorelei",
+            "name": "Lorelei",
+            "region": "Johto",
+            "location": "Ice Path B2F",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Johto Elite Four completed"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_misty",
+            "name": "Misty",
+            "region": "Johto",
+            "location": "Route 41",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Johto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_neroli",
+            "name": "Neroli",
+            "region": "Johto",
+            "location": "Ilex Forest",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Johto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_professor_elm",
+            "name": "Professor Elm",
+            "region": "Johto",
+            "location": "Ruins of Alph (Research Center)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Johto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_sage",
+            "name": "Sage",
+            "region": "Johto",
+            "location": "Violet City (Sprout Tower 3F)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Johto Champion"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_terminator",
+            "name": "Terminator",
+            "region": "Johto",
+            "location": "Mt. Silver Moltres Chamber",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Sinnoh League championship"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "johto_thor",
+            "name": "Thor",
+            "region": "Johto",
+            "location": "Whirl Islands B4F",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Sinnoh Champion"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_brock",
+            "name": "Brock",
+            "region": "Kanto",
+            "location": "Diglett's Cave",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Kanto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_chuck",
+            "name": "Chuck",
+            "region": "Kanto",
+            "location": "Saffron City (Gold's Gym)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Johto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_cie",
+            "name": "Cie",
+            "region": "Kanto",
+            "location": "Fluffles Wonderland",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Sinnoh League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_erika",
+            "name": "Erika",
+            "region": "Kanto",
+            "location": "Viridian Maze",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Kanto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_george",
+            "name": "George",
+            "region": "Kanto",
+            "location": "Pewter Jail",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Pre-completion of the Legendary Event Move Quest",
+                "Be Kanto Champion"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_guardian_(entei)",
+            "name": "Guardian (Entei)",
+            "region": "Kanto",
+            "location": "Route 25 (Route 25 Cave)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Johto League",
+                "Have at least 200 hours of playing time"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_jessie_and_james",
+            "name": "Jessie & James",
+            "region": "Kanto",
+            "location": "Celadon City",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have a Pikachu on-hand",
+                "Kanto championship"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_klohver",
+            "name": "Klohver",
+            "region": "Kanto",
+            "location": "Pinkan Island Meadow",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have Access to Pinkan Island Meadow"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_koichi",
+            "name": "Koichi",
+            "region": "Kanto",
+            "location": "Saffron Dojo",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Kanto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_naero",
+            "name": "Naero",
+            "region": "Kanto",
+            "location": "Cerulean Cave B1F",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Cerulean Cave access",
+                "Have completed the Johto League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_officer_jenny",
+            "name": "Officer Jenny",
+            "region": "Kanto",
+            "location": "Pinkan City (Pinkan Lighthouse 2F)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Hoenn League championship (one of the prerequisites of entering the boss' site in Pinkan Island"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_officer_shamac",
+            "name": "Officer Shamac",
+            "region": "Kanto",
+            "location": "Pewter City (Jail)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Be Kanto champion"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_prehax",
+            "name": "Prehax",
+            "region": "Kanto",
+            "location": "Munchlax Resort (House 1)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Must have completed the Kanto League",
+                "Must have only 2 Pokémon in team",
+                "all fighting moves banned."
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_professor_oak",
+            "name": "Professor Oak",
+            "region": "Kanto",
+            "location": "Cinnabar Island (Lab Room 2)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Be Kanto Champion"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_shary_and_shaui",
+            "name": "Shary & Shaui",
+            "region": "Kanto",
+            "location": "Love Island (House 1)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Be Kanto champion",
+                "Access to Love Island"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_the_pumpkin_king",
+            "name": "The Pumpkin King",
+            "region": "Kanto",
+            "location": "Lavender Town Graveyard",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Be Kanto Champion"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_urahara",
+            "name": "Urahara",
+            "region": "Kanto",
+            "location": "Pokemon Tower 3F",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Kanto Champion",
+                "Only level 100 Pokémon"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "kanto_xylos",
+            "name": "Xylos",
+            "region": "Kanto",
+            "location": "Pokemon Club (Vermilion City)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Caught Data of all eeveelutions",
+                "Kanto Champion"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "sinnoh_ash_westbrook",
+            "name": "Ash Westbrook",
+            "region": "Sinnoh",
+            "location": "Spear Pillar",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Sinnoh League",
+                "250 hours play time",
+                "80 hours Sinnoh play time"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "sinnoh_letrix",
+            "name": "Letrix",
+            "region": "Sinnoh",
+            "location": "Valley Windworks",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Sinnoh League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "sinnoh_link",
+            "name": "Link",
+            "region": "Sinnoh",
+            "location": "Twinleaf Town (House 2)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Sinnoh League."
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "sinnoh_logan",
+            "name": "Logan",
+            "region": "Sinnoh",
+            "location": "Cave Of Justice (Route 210 North)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Sinnoh League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "sinnoh_maribela",
+            "name": "Maribela",
+            "region": "Sinnoh",
+            "location": "Floaroma Meadow",
+            "cooldown_hours": 288,
+            "requirements": [
+                "6 level 100 Pokémons in current party",
+                "Having completed the Sinnoh League"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "sinnoh_medusa_and_eldir",
+            "name": "Medusa & Eldir",
+            "region": "Sinnoh",
+            "location": "Oreburgh Gate(Legends Cave)",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Be Sinnoh Champion",
+                "Snorlax disallowed"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "sinnoh_professor_rowan",
+            "name": "Professor Rowan",
+            "region": "Sinnoh",
+            "location": "Jubilife City School",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Be Sinnoh Champion",
+                "Caught data of 50 Pokémon native to Sinnoh"
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "sinnoh_saphirr",
+            "name": "Saphirr",
+            "region": "Sinnoh",
+            "location": "Route 227",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Sinnoh League",
+                "Completed the Heatran Quest",
+                "One Fire Type Pokémon in the team",
+                "One Pokémon with the move Rock Climb."
+            ],
+            "last_defeated": null
+        },
+        {
+            "id": "sinnoh_spectify",
+            "name": "Spectify",
+            "region": "Sinnoh",
+            "location": "Sandgem Town House",
+            "cooldown_hours": 288,
+            "requirements": [
+                "Having completed the Sinnoh League"
+            ],
+            "last_defeated": null
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "name": "pro-bosses-tracker",
+    "version": "1.0.0",
+    "description": "Pokemon Revolution Online Boss Tracker - Neon Cyberpunk Edition",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "dist": "electron-packager . \"PRO Bosses Tracker\" --platform=win32 --arch=x64 --icon=renderer/img/Poké_Ball_icon.ico --overwrite --out=dist"
+    },
+    "devDependencies": {
+        "electron": "^34.0.0",
+        "electron-packager": "^17.1.2"
+    }
+}

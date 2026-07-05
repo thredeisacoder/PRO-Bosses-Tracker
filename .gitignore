@@ -1,0 +1,16 @@
+# Dependency directories
+node_modules/
+
+# Production build outputs
+dist/
+
+# Local logs and debug files
+debug_log.txt
+
+# User specific data (saves, settings)
+user_data.json
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
